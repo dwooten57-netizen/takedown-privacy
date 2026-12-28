@@ -1,4 +1,3 @@
-
 ---
 title: Takedown Privacy Policy
 ---
